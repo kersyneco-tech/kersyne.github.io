@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KERSYNE - Luxury Fashion Brand</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER/NAVIGATION -->
+<header class="header" id="header">
+    <nav class="navbar">
+        <div class="logo">
+            <h1>KERSYNE</h1>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#philosophy">Philosophy</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#story">Story</a></li>
+            <li><a href="#values">Values</a></li>
+            <li><a href="#lookbook">Lookbook</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+<!-- SECTION 1: HERO -->
+<section class="hero" id="hero">
+    <video autoplay muted loop class="hero-video">
+        <source src="https://videos.pexels.com/video-files/3045163/3045163-sd_640_360_25fps.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="hero-logo">
+            <h1 class="hero-title" data-aos="fade-up">KERSYNE</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Discipline. Resilience. Evolution.</p>
+        </div>
+        <a href="#collection" class="cta-button" data-aos="fade-up" data-aos-delay="400">Explore Collection</a>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+        <span></span>
+    </div>
+</section>
+
+<!-- SECTION 2: PHILOSOPHY -->
+<section class="philosophy" id="philosophy">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our Philosophy</h2>
+            <p class="section-subtitle">Quiet Luxury, Loud Impact</p>
+        </div>
+        <div class="philosophy-grid">
+            <div class="philosophy-card" data-aos="fade-up">
+                <h3>Discipline</h3>
+                <p>Every stitch is intentional. Every fabric chosen with purpose. We believe in the power of restraint and precision in every design decision.</p>
+            </div>
+            <div class="philosophy-card" data-aos="fade-up" data-aos-delay="100">
+                <h3>Authenticity</h3>
+                <p>No trends, no compromise. KERSYNE pieces are timeless by design, created for individuals who value substance over seasonality.</p>
+            </div>
+            <div class="philosophy-card" data-aos="fade-up" data-aos-delay="200">
+                <h3>Craftsmanship</h3>
+                <p>Handcrafted excellence. We partner with master artisans who understand that true luxury is built on decades of expertise and dedication.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3: FEATURED COLLECTION -->
+<section class="featured-collection" id="collection">
+    <div class="collection-image-left" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);"></div>
+    <div class="collection-content">
+        <h2 class="section-title" data-aos="fade-left">The Essentials</h2>
+        <p class="section-subtitle" data-aos="fade-left" data-aos-delay="100">Minimalist Luxury</p>
+        <p class="collection-text" data-aos="fade-left" data-aos-delay="200">
+            A curated selection of timeless pieces designed for the modern luxury consumer. Each item in The Essentials collection represents our core values: simplicity, quality, and sophistication.
+        </p>
+        <ul class="features-list" data-aos="fade-left" data-aos-delay="300">
+            <li>✓ Premium Italian Fabrics</li>
+            <li>✓ Ethically Sourced Materials</li>
+            <li>✓ Limited Edition Pieces</li>
+            <li>✓ Lifetime Quality Guarantee</li>
+        </ul>
+        <button class="cta-button" onclick="scrollToSection('#lookbook')">View Collection</button>
+    </div>
+</section>
+
+<!-- SECTION 4: BRAND STORY -->
+<section class="brand-story" id="story">
+    <div class="container">
+        <div class="story-header">
+            <h2 class="section-title">Connecticut Heritage</h2>
+            <p class="section-subtitle">Rooted in Tradition, Built for Tomorrow</p>
+        </div>
+        <div class="story-content">
+            <div class="story-text" data-aos="fade-right">
+                <p>KERSYNE was founded with a singular vision: to create fashion that transcends trends and celebrates the individual. Born in Connecticut, our brand draws inspiration from the quiet elegance of the American Northeast, where heritage meets innovation.</p>
+                <p>Founded by visionary designers who refused to compromise on quality, KERSYNE stands as a testament to what happens when passion meets precision. Every piece tells a story of resilience, evolution, and unwavering commitment to excellence.</p>
+                <p>Today, KERSYNE represents more than fashion. It's a philosophy. A way of life for those who understand that true luxury speaks softly but carries profound meaning.</p>
+            </div>
+            <div class="story-image" data-aos="fade-left">
+                <div class="image-placeholder" style="background: linear-gradient(45deg, #4a4a4a 0%, #1a1a1a 100%);"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 5: PRODUCT SHOWCASE -->
+<section class="product-showcase" id="products">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image" style="background: linear-gradient(135deg, #3a3a3a 0%, #1a1a1a 100%);"></div>
+                <div class="product-info">
+                    <h3>Classic Wool Blazer</h3>
+                    <p>Premium Italian wool blend</p>
+                    <span class="price">$899</span>
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="product-image" style="background: linear-gradient(135deg, #2d2d2d 0%, #0f0f0f 100%);"></div>
+                <div class="product-info">
+                    <h3>Silk Essentials Shirt</h3>
+                    <p>Pure mulberry silk</p>
+                    <span class="price">$599</span>
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="product-image" style="background: linear-gradient(135deg, #4a4a4a 0%, #1f1f1f 100%);"></div>
+                <div class="product-info">
+                    <h3>Tailored Trousers</h3>
+                    <p>Luxury cotton sateen</p>
+                    <span class="price">$499</span>
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="product-image" style="background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 100%);"></div>
+                <div class="product-info">
+                    <h3>Cashmere Sweater</h3>
+                    <p>Grade A Himalayan cashmere</p>
+                    <span class="price">$799</span>
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="product-image" style="background: linear-gradient(135deg, #2a2a2a 0%, #0a0a0a 100%);"></div>
+                <div class="product-info">
+                    <h3>Leather Accessories</h3>
+                    <p>Ethically sourced leather</p>
+                    <span class="price">$399</span>
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="product-image" style="background: linear-gradient(135deg, #3f3f3f 0%, #1a1a1a 100%);"></div>
+                <div class="product-info">
+                    <h3>Evening Gown</h3>
+                    <p>Couture-inspired design</p>
+                    <span class="price">$1,299</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 6: BRAND VALUES -->
+<section class="brand-values" id="values">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Our Values</h2>
+        <div class="values-grid">
+            <div class="value-item" data-aos="fade-up">
+                <div class="value-icon">💎</div>
+                <h3>Discipline</h3>
+                <p>Unwavering commitment to excellence in every detail, every process, every decision.</p>
+            </div>
+            <div class="value-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="value-icon">🏔️</div>
+                <h3>Resilience</h3>
+                <p>The strength to stand firm in our values while the world changes around us.</p>
+            </div>
+            <div class="value-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="value-icon">✨</div>
+                <h3>Self-Evolution</h3>
+                <p>Constant growth, learning, and refinement while maintaining our core identity.</p>
+            </div>
+            <div class="value-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="value-icon">❤️</div>
+                <h3>Emotional Strength</h3>
+                <p>Designs that connect with the soul and empower the wearer from within.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 7: LOOKBOOK -->
+<section class="lookbook" id="lookbook">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Lookbook</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">See the Essence of KERSYNE</p>
+        <div class="lookbook-grid">
+            <div class="lookbook-item" data-aos="fade-up">
+                <div class="lookbook-image" style="background: linear-gradient(to bottom, #2a2a2a 0%, #0a0a0a 100%);"></div>
+                <h3>Urban Minimalist</h3>
+            </div>
+            <div class="lookbook-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="lookbook-image" style="background: linear-gradient(to bottom, #1a1a1a 0%, #3a3a3a 100%);"></div>
+                <h3>Classic Elegance</h3>
+            </div>
+            <div class="lookbook-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="lookbook-image" style="background: linear-gradient(to bottom, #3f3f3f 0%, #0f0f0f 100%);"></div>
+                <h3>Evening Luxury</h3>
+            </div>
+            <div class="lookbook-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="lookbook-image" style="background: linear-gradient(to bottom, #2d2d2d 0%, #1a1a1a 100%);"></div>
+                <h3>Casual Sophistication</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 8: TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">What Clients Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card" data-aos="fade-up">
+                <div class="stars">★★★★★</div>
+                <p>"KERSYNE pieces have become my everyday luxury. The quality is incomparable, and each item feels like an investment in myself."</p>
+                <p class="testimonial-author">— Sarah Mitchell</p>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="stars">★★★★★</div>
+                <p>"Finally, a brand that understands luxury doesn't need to scream. KERSYNE speaks in whispers and delivers in excellence."</p>
+                <p class="testimonial-author">— James Chen</p>
+            </div>
+            <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="stars">★★★★★</div>
+                <p>"The craftsmanship is evident in every seam. I've owned KERSYNE for two years, and it looks better than the day I bought it."</p>
+                <p class="testimonial-author">— Emily Rodriguez</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 9: NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+    <div class="container">
+        <div class="newsletter-content" data-aos="fade-up">
+            <h2>Join the KERSYNE Circle</h2>
+            <p>Exclusive access to new collections, behind-the-scenes insights, and luxury lifestyle content.</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="cta-button">Subscribe</button>
+            </form>
+            <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 10: FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-column">
+                <h4>KERSYNE</h4>
+                <p>Luxury fashion built on discipline, resilience, and evolution.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#philosophy">Philosophy</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#story">Our Story</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#shipping">Shipping & Returns</a></li>
+                    <li><a href="#size">Size Guide</a></li>
+                    <li><a href="#care">Care Instructions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="https://instagram.com">Instagram</a></li>
+                    <li><a href="https://twitter.com">Twitter</a></li>
+                    <li><a href="https://linkedin.com">LinkedIn</a></li>
+                    <li><a href="https://facebook.com">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KERSYNE. All rights reserved. | <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a></p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
